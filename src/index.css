@@ -1,0 +1,76 @@
+:root{
+  --color-background:rgb(218, 218, 218);
+  --color-card-main:rgb(255, 255, 255);
+}
+
+body{
+  background-color: var(--color-background);
+}
+
+form{
+  display: inherit;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+
+#root{
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;          
+}
+
+.step-index-display{
+  margin-left: auto;
+}
+
+.card-main{
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-card-main);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  margin: 1rem;
+  width: 600px;
+  height: 400px;
+}
+
+.page-index-display{
+
+  background-color: var(--color-card-main);
+  
+}
+
+.form-step{
+  display: grid;
+  gap: 1rem 0.5rem;
+  width: 100%;
+  justify-content: flex-start;
+  grid-template-columns: auto minmax(auto, 400px);
+}
+
+.button-holder{
+  margin-top:auto;
+  display: flex;
+  width: 100%;
+}
+
+.button-holder button{
+  font-size: 25px;
+  border-radius: 25px;
+  border: none;
+  width: 100px;
+}
+
+.acc-err-msg{
+  font-size: 12px;
+  margin: 0px;
+  padding: 0px;
+  color: red;
+}
+
+.password-checkbox{
+  transform: translateX(-150%);
+}
